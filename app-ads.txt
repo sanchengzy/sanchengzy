@@ -1,3 +1,2 @@
-# app-ads.txt
-# This file will be used for mobile app advertising verification
-# Add your AdMob and other ad network publisher IDs here when your apps are published
+# 2026-12-10 Admob
+google.com, pub-7562011694941051, DIRECT, f08c47fec0942fa0
