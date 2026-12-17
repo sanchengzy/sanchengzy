@@ -1,2 +1,19 @@
 # 2026-12-10 Admob
 google.com, pub-7562011694941051, DIRECT, f08c47fec0942fa0
+
+# 2026-12-17 Pangle
+pangleglobal.com,5047209,DIRECT
+opera.com,pub13738037153024,RESELLER,55a0c5fd61378de3
+taurusx.com,80068, RESELLER
+inmobi.com, c4319f8d812c4c93af6af06d3a10bf33, RESELLER, 83e75a7ae333ca9d
+pubmatic.com,168292,RESELLER,5d62403b186f2ace
+pubmatic.com, 168303, RESELLER, 5d62403b186f2ace
+start.io, 158727715, RESELLER
+display.io, 236374, RESELLER
+bidmachine.io,1561,RESELLER
+bidmachine.io,1560,RESELLER
+bidmachine.io,1539,RESELLER
+indexexchange.com,216408,RESELLER,50b1c356f2c5c8fc
+rubiconproject.com, 28925, RESELLER, 0bfd66d529a55807
+bidease.com, P29k1jy31F0H, RESELLER
+
