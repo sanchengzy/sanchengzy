@@ -17,3 +17,5 @@ indexexchange.com,216408,RESELLER,50b1c356f2c5c8fc
 rubiconproject.com, 28925, RESELLER, 0bfd66d529a55807
 bidease.com, P29k1jy31F0H, RESELLER
 
+# 2026-12-17 Vungle
+6b23a5f9e6c1a0a1379fdc7a, DIRECT, c107d686becd2d77
